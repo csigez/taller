@@ -13,11 +13,7 @@ class AssignMoneyToCategory {
     required int amount,
   }) async {
     await _budgetRepository.save(
-      BudgetMonth(
-        month: month,
-        categoryId: categoryId,
-        assignedAmount: amount,
-      ),
+      BudgetMonth(month: month, categoryId: categoryId, assignedAmount: amount),
     );
   }
 }

@@ -3,7 +3,7 @@ class YearMonth implements Comparable<YearMonth> {
   final int month; // 1–12
 
   const YearMonth(this.year, this.month)
-      : assert(month >= 1 && month <= 12, 'Month must be between 1 and 12');
+    : assert(month >= 1 && month <= 12, 'Month must be between 1 and 12');
 
   static YearMonth fromDateTime(DateTime dt) => YearMonth(dt.year, dt.month);
 

@@ -36,6 +36,14 @@ class Transaction {
       isCleared == other.isCleared;
 
   @override
-  int get hashCode =>
-      Object.hash(id, accountId, categoryId, amount, date, payee, memo, isCleared);
+  int get hashCode => Object.hash(
+    id,
+    accountId,
+    categoryId,
+    amount,
+    date,
+    payee,
+    memo,
+    isCleared,
+  );
 }

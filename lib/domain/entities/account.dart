@@ -5,11 +5,7 @@ class Account {
   final String name;
   final AccountType type;
 
-  const Account({
-    required this.id,
-    required this.name,
-    required this.type,
-  });
+  const Account({required this.id, required this.name, required this.type});
 
   @override
   bool operator ==(Object other) =>

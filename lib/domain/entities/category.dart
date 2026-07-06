@@ -3,11 +3,7 @@ class Category {
   final String name;
   final String? groupName;
 
-  const Category({
-    required this.id,
-    required this.name,
-    this.groupName,
-  });
+  const Category({required this.id, required this.name, this.groupName});
 
   @override
   bool operator ==(Object other) =>
