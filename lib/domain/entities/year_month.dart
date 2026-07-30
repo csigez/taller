@@ -9,6 +9,12 @@ class YearMonth implements Comparable<YearMonth> {
 
   bool isAtOrBefore(YearMonth other) => compareTo(other) <= 0;
 
+  YearMonth get next =>
+      month == 12 ? YearMonth(year + 1, 1) : YearMonth(year, month + 1);
+
+  YearMonth get previous =>
+      month == 1 ? YearMonth(year - 1, 12) : YearMonth(year, month - 1);
+
   @override
   int compareTo(YearMonth other) {
     if (year != other.year) return year.compareTo(other.year);

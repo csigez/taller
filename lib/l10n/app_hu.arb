@@ -1,0 +1,142 @@
+{
+  "@@locale": "hu",
+
+  "appTitle": "Költségvetés app",
+
+  "cancel": "Mégse",
+  "delete": "Törlés",
+  "save": "Mentés",
+  "create": "Létrehozás",
+  "errorWithMessage": "Hiba történt: {message}",
+  "@errorWithMessage": {
+    "placeholders": {
+      "message": {"type": "String"}
+    }
+  },
+  "previousMonth": "Előző hónap",
+  "nextMonth": "Következő hónap",
+  "nameLabel": "Név",
+  "nameRequired": "A név megadása kötelező",
+
+  "tabDashboard": "Kezdőlap",
+  "tabAccounts": "Fiókok",
+  "tabBudget": "Büdzsé",
+  "tabTransactions": "Tranzakciók",
+  "tabReports": "Riportok",
+
+  "dashboardTitle": "Kezdőlap",
+  "readyToAssign": "Beosztható pénz",
+  "overspentCategoriesTitle": "Legjobban túlköltött kategóriák",
+  "noOverspentCategories": "Nincs túlköltött kategóriád ebben a hónapban.",
+  "createAccountFirst": "Előbb hozz létre egy fiókot a Fiókok képernyőn",
+
+  "accountsTitle": "Fiókok",
+  "accountsEmpty": "Még nincs fiókod, adj hozzá egyet",
+  "deleteAccountTitle": "Fiók törlése",
+  "deleteAccountConfirm": "Biztosan törlöd a(z) \"{name}\" fiókot? Ez nem vonható vissza.",
+  "@deleteAccountConfirm": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "newAccount": "Új fiók",
+  "editAccount": "Fiók szerkesztése",
+  "accountTypeLabel": "Típus",
+  "openingBalanceLabel": "Kezdő egyenleg (Ft)",
+  "invalidAmount": "Érvénytelen összeg",
+  "accountTypeChecking": "Folyószámla",
+  "accountTypeCash": "Készpénz",
+  "accountTypeCreditCard": "Hitelkártya",
+  "accountTypeSavings": "Megtakarítás",
+
+  "budgetTitle": "Büdzsé",
+  "assignedColumn": "Hozzárendelve",
+  "activityColumn": "Aktivitás",
+  "availableColumn": "Elérhető",
+  "otherCategories": "Egyéb kategóriák",
+  "categoriesEmpty": "Még nincs kategóriád, adj hozzá egyet",
+  "deleteCategoryTitle": "Kategória törlése",
+  "deleteCategoryConfirm": "Biztosan törlöd a(z) \"{name}\" kategóriát? A hozzá tartozó tranzakciók megmaradnak, de kategória nélkül.",
+  "@deleteCategoryConfirm": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "newCategory": "Új kategória",
+  "editCategory": "Kategória szerkesztése",
+  "groupOptionalLabel": "Csoport (opcionális)",
+
+  "transactionsTitle": "Tranzakciók",
+  "accountLabel": "Fiók",
+  "categoryLabel": "Kategória",
+  "allAccounts": "Minden fiók",
+  "allCategories": "Minden kategória",
+  "uncategorized": "Kategorizálatlan",
+  "searchLabel": "Keresés (kedvezményezett, megjegyzés)",
+  "transactionsEmpty": "Még nincs tranzakciód, rögzíts egyet",
+  "unknownAccount": "Ismeretlen fiók",
+  "unknownCategory": "Ismeretlen kategória",
+  "noPayee": "(nincs kedvezményezett)",
+  "deleteTransactionTitle": "Tranzakció törlése",
+  "deleteTransactionConfirm": "Biztosan törlöd ezt a tranzakciót?",
+  "expense": "Kiadás",
+  "income": "Bevétel",
+  "amountLabel": "Összeg (Ft)",
+  "accountRequired": "A fiók kiválasztása kötelező",
+  "amountRequired": "Az összeg megadása kötelező",
+  "amountMustBePositive": "Adj meg egy pozitív egész összeget",
+  "dateLabel": "Dátum",
+  "payeeLabel": "Kedvezményezett",
+  "memoOptionalLabel": "Megjegyzés (opcionális)",
+  "record": "Rögzítés",
+  "editTransaction": "Tranzakció szerkesztése",
+  "newTransaction": "Új tranzakció",
+
+  "reportsTitle": "Riportok",
+  "spendingByCategory": "Költés kategóriánként",
+  "spendingLastMonths": "Költés az elmúlt {count} hónapban",
+  "@spendingLastMonths": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "noSpendingThisMonth": "Nincs kiadás ebben a hónapban.",
+  "noSpendingRecentMonths": "Nincs kiadás az elmúlt hónapokban.",
+
+  "settingsTitle": "Beállítások",
+  "appLockToggle": "Alkalmazászár",
+  "appLockToggleSubtitle": "PIN-kód és biometrikus azonosítás az app megnyitásához",
+  "changePin": "PIN-kód módosítása",
+  "setPinTitle": "PIN-kód beállítása",
+  "currentPinLabel": "Jelenlegi PIN-kód",
+  "newPinLabel": "Új PIN-kód (4-6 számjegy)",
+  "confirmPinLabel": "Új PIN-kód megerősítése",
+  "pinInvalidFormat": "A PIN-kód 4-6 számjegy legyen",
+  "pinMismatch": "A két PIN-kód nem egyezik",
+  "pinIncorrect": "Hibás PIN-kód",
+  "pinSaved": "PIN-kód elmentve",
+  "lockScreenTitle": "Az alkalmazás zárolva van",
+  "pinLabel": "PIN-kód",
+  "unlock": "Feloldás",
+  "unlockWithBiometrics": "Feloldás biometrikus azonosítással",
+  "biometricReason": "Oldd fel a költségvetés alkalmazást",
+
+  "onboardingWelcomeTitle": "Üdvözöl a borítékos költségvetés!",
+  "onboardingWelcomeBody": "Minden forintnak adj feladatot: oszd be a pénzed kategóriákba (borítékokba), így mindig látod, mire mennyit költhetsz.",
+  "onboardingBudgetTitle": "Büdzsé és kategóriák",
+  "onboardingBudgetBody": "A Büdzsé képernyőn rendelsz pénzt a kategóriákhoz. A Beosztható pénz mutatja, mennyit oszthatsz még be.",
+  "onboardingTrackTitle": "Fiókok és tranzakciók",
+  "onboardingTrackBody": "Rögzítsd a kiadásaid és bevételeid — a fiókegyenlegek és a kategóriák azonnal frissülnek, a riportokon pedig követheted a költéseid.",
+  "onboardingAccountStepTitle": "Hozd létre az első fiókod",
+  "onboardingAccountStepBody": "Add meg a fiók nevét, típusát és jelenlegi egyenlegét — ez lesz a kezdő beosztható pénzed.",
+  "onboardingCategoriesStepTitle": "Válassz kezdő kategóriákat",
+  "onboardingCategoriesStepBody": "Ezeket később bármikor módosíthatod vagy bővítheted.",
+  "next": "Tovább",
+  "getStarted": "Kezdés",
+  "templateHousing": "Lakhatás",
+  "templateGroceries": "Élelmiszer",
+  "templateTransport": "Közlekedés",
+  "templateHealth": "Egészség",
+  "templateEntertainment": "Szórakozás",
+  "templateSavings": "Megtakarítás"
+}
